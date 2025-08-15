@@ -9,4 +9,4 @@
 # COMMAND ----------
 
 df = spark.read.table("dltsravani.source.orders")
-display(df)
+
